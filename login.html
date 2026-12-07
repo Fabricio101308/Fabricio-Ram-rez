@@ -1,0 +1,30 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar sesión</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/login.css') }}">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>Inicio de sesión</h1>
+
+        <form method="POST">
+
+            <label>Usuario:</label>
+            <input type="text" name="usuario"
+                   placeholder="Ingresa tu usuario" required>
+
+            <label>Contraseña:</label>
+            <input type="password" name="password"
+                   placeholder="Ingresa tu contraseña" required>
+
+            <button type="submit">Entrar</button>
+
+        </form>
+    </div>
+</body>
+</html>

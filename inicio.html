@@ -1,0 +1,27 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bienvenida</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/inicio.css') }}">
+</head>
+<body>
+
+    <div class="contenedor">
+
+        <h1>¡Bienvenido al sistema!</h1>
+
+        <p>Hola, {{ current_user.id }}</p>
+
+        <p>Tu rol es: {{ current_user.rol }}</p>
+
+        {% if current_user.rol == "administrador" %}
+            <a href="/admin">Ir al panel de administración</a>
+        {% endif %}
+
+        <a href="/salir" class="salir">Cerrar sesión</a>
+    </div>
+</body>
+</html>

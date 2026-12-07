@@ -1,0 +1,17 @@
+* {box-sizing: border-box;}
+
+body { margin: 0; font-family: Arial, sans-serif; background: linear-gradient(135deg, #141e30, #243b55, #6a11cb); min-height: 100vh; display: flex; justify-content: center; align-items: center; }
+
+.contenedor { background: rgba(255, 255, 255, 0.12); padding: 40px; width: 380px; border-radius: 20px; text-align: center; color: white; box-shadow: 0 10px 30px rgba(0,0,0,0.4); border: 1px solid rgba(255,255,255,0.2); }
+
+h1 { color: white; margin-bottom: 30px; text-align: center; }
+
+form { display: flex; flex-direction: column; width: 100%; }
+
+label { text-align: left; margin-bottom: 8px; color: white; }
+
+input { width: 100%; padding: 13px; border: none; border-radius: 10px; margin-bottom: 22px; outline: none; font-size: 15px; }
+
+button { width: 100%; padding: 13px; background: #00c6ff; color: white; border: none; border-radius: 10px; font-size: 16px; cursor: pointer; transition: 0.3s; }
+
+button:hover { background: #0072ff; transform: scale(1.03); }
